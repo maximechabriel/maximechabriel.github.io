@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /lyon-map/people/
+Disallow: /lyon-map/people_of_each_year/

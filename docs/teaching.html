@@ -418,7 +418,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   /* Headroom */
 
   d-title {
-    padding-top: 6rem;
+    padding-top: 4.25rem;
   }
 
   @media print {
@@ -884,6 +884,56 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
     .grid {
       grid-column-gap: 32px;
+    }
+  }
+
+  /* A wider text column on wide screens (the user's, 18 Dec 2026): 800px
+     from 1280px of window, 904px from 1440px, 1008px from 1600px, against
+     704px in the template. Twelve columns and thirteen 32px gaps must fit
+     in the window: 12 x width + 416 <= the breakpoint. */
+  @media(min-width: 1280px) {
+    .base-grid,
+    distill-header,
+    d-title,
+    d-abstract,
+    d-article,
+    d-appendix,
+    distill-appendix,
+    d-byline,
+    d-footnote-list,
+    d-citation-list,
+    distill-footer {
+      grid-template-columns: [screen-start] 1fr [page-start kicker-start] 72px [middle-start] 72px [text-start kicker-end] 72px 72px 72px 72px 72px 72px 72px 72px [text-end gutter-start] 72px [middle-end] 72px [page-end gutter-end] 1fr [screen-end];
+    }
+  }
+  @media(min-width: 1440px) {
+    .base-grid,
+    distill-header,
+    d-title,
+    d-abstract,
+    d-article,
+    d-appendix,
+    distill-appendix,
+    d-byline,
+    d-footnote-list,
+    d-citation-list,
+    distill-footer {
+      grid-template-columns: [screen-start] 1fr [page-start kicker-start] 85px [middle-start] 85px [text-start kicker-end] 85px 85px 85px 85px 85px 85px 85px 85px [text-end gutter-start] 85px [middle-end] 85px [page-end gutter-end] 1fr [screen-end];
+    }
+  }
+  @media(min-width: 1600px) {
+    .base-grid,
+    distill-header,
+    d-title,
+    d-abstract,
+    d-article,
+    d-appendix,
+    distill-appendix,
+    d-byline,
+    d-footnote-list,
+    d-citation-list,
+    distill-footer {
+      grid-template-columns: [screen-start] 1fr [page-start kicker-start] 98px [middle-start] 98px [text-start kicker-end] 98px 98px 98px 98px 98px 98px 98px 98px [text-end gutter-start] 98px [middle-end] 98px [page-end gutter-end] 1fr [screen-end];
     }
   }
 
@@ -2222,6 +2272,32 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <!--/radix_placeholder_site_in_header-->
 
 
+<style type="text/css">
+/* Larger screens get proportionally larger text and pictures. The steps keep the
+   zoomed page at least 1600px wide, which the widest column layout needs. */
+:root { --screen-zoom: 1; }
+@media screen and (min-width: 1800px) { :root { --screen-zoom: 1.1; } }
+@media screen and (min-width: 2000px) { :root { --screen-zoom: 1.2; } }
+@media screen and (min-width: 2200px) { :root { --screen-zoom: 1.3; } }
+@media screen and (min-width: 2500px) { :root { --screen-zoom: 1.4; } }
+html { zoom: var(--screen-zoom); }
+</style>
+<style type="text/css">
+/* The page title sits in the menu bar, on the same line as the name and the
+   menu, instead of in a band of its own. Phones keep the band: no room there. */
+.distill-site-header { position: relative; }
+.distill-site-header .page-title { display: none; }
+@media screen and (min-width: 769px) {
+  .distill-site-header .page-title {
+    display: block; position: absolute; left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Lato', sans-serif; font-size: 30px; font-weight: 700; line-height: 1; white-space: nowrap;
+    color: rgba(0, 49, 60, 1);
+  }
+  d-title, d-title + hr.section-separator { display: none !important; }
+  d-article { padding-top: 4.75rem !important; }
+}
+</style>
 </head>
 
 <body>
@@ -2239,6 +2315,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <div class="nav-left">
 <a href="index.html" class="title">Maxime Chabriel</a>
 </div>
+<span class="page-title">Teaching</span>
 <div class="nav-right">
 <a href="index.html">Home</a>
 <a href="research.html">Research</a>
