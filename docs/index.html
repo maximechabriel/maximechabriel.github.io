@@ -692,6 +692,13 @@ document.addEventListener('DOMContentLoaded', function(e) {
 @media screen and (min-width: 2500px) { :root { --screen-zoom: 1.4; } }
 html { zoom: var(--screen-zoom); }
 </style>
+<style type="text/css">
+/* The menu entry of the page being read. */
+.distill-site-header .nav-right a.current {
+  font-weight: 700;
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px;
+}
+</style>
 </head>
   <body>
 
@@ -702,7 +709,7 @@ html { zoom: var(--screen-zoom); }
           <a href="index.html" class="title">Maxime Chabriel</a>
           </div>
           <div class="nav-right">
-          <a href="index.html">Home</a>
+          <a href="index.html" class="current" aria-current="page">Home</a>
           <a href="research.html">Research</a>
           <a href="cv/CV_Maxime_Chabriel.pdf">CV</a>
           <a href="javascript:void(0);" class="nav-toggle">☰</a>
@@ -776,18 +783,27 @@ html { zoom: var(--screen-zoom); }
             Science and investigating new methods in Digital
             Humanities.</p>
 </div>
-<div class="home-project-tiles" style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px; margin:1.2em 0 0; width:100%; max-width:calc(70vh / var(--screen-zoom) + 120px); text-align:left;">
-<a href="research.html#la-situation-financiere-des-communes" style="display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<h3 class="home-projects-heading" style="margin:1.2em 0 0.6em; font-size:1.15rem; text-align:left; width:100%;">My projects...</h3>
+<div class="home-project-tiles" style="display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x proximity; margin:0 0 0; padding-bottom:10px; width:100%; text-align:left;">
+<a href="research.html#political-press-and-economic-censorship-in-france-during-the-long-19th-century" style="flex:0 0 clamp(150px, calc(23vh / var(--screen-zoom) + 30px), 240px); scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<img src="images/cham_caricature_loi_contre_la_presse_detail.jpg" alt="Caricature by Cham: the law against the press crushes a newspaper under a stamp press" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
+<h3 style="margin:0 0 0.3em; font-size:0.85rem; line-height:1.3;">Political press and economic censorship in France during the long 19th century</h3>
+</a>
+<a href="research.html#la-situation-financiere-des-communes" style="flex:0 0 clamp(150px, calc(23vh / var(--screen-zoom) + 30px), 240px); scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
 <img src="images/commune_finances_map.jpg" alt="Map of France with each commune coloured by its population in 1901" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
 <h3 style="margin:0 0 0.3em; font-size:0.85rem; line-height:1.3;">La Situation financière des communes</h3>
 </a>
-<a href="research.html#a-panel-database-of-newspapers-in-france-during-the-third-republic" style="display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<a href="research.html#mapping-the-city-of-lyon" style="flex:0 0 clamp(150px, calc(23vh / var(--screen-zoom) + 30px), 240px); scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<img src="images/lyon_addresses_map.jpg" alt="Plan of Lyon in 1847 with the addresses of the people listed in the directories shaded by their number" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
+<h3 style="margin:0 0 0.3em; font-size:0.85rem; line-height:1.3;">Mapping the city of Lyon</h3>
+</a>
+<a href="research.html#a-panel-database-of-newspapers-in-france-during-the-third-republic" style="flex:0 0 clamp(150px, calc(23vh / var(--screen-zoom) + 30px), 240px); scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
 <img src="images/annuaire_mermet_1880_title_page.jpg" alt="Title page of the Annuaire de la presse française, 1880, by Émile Mermet" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
 <h3 style="margin:0 0 0.3em; font-size:0.85rem; line-height:1.3;">A panel database of newspapers in France during the Third Republic</h3>
 </a>
-<a href="research.html#political-press-and-economic-censorship-in-france-during-the-long-19th-century" style="display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
-<img src="images/cham_caricature_loi_contre_la_presse_detail.jpg" alt="Caricature by Cham: the law against the press crushes a newspaper under a stamp press" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
-<h3 style="margin:0 0 0.3em; font-size:0.85rem; line-height:1.3;">Political press and economic censorship in France during the long 19th century</h3>
+<a href="research.html#bibliographie-de-la-france" style="flex:0 0 clamp(150px, calc(23vh / var(--screen-zoom) + 30px), 240px); scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<img src="images/bibliographie_de_l_empire_francais_1811_first_issue.jpg" alt="Head of the first issue of the Bibliographie de l'Empire français, 1 November 1811" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
+<h3 style="margin:0 0 0.3em; font-size:0.85rem; line-height:1.3;">Bibliographie de la France</h3>
 </a>
 </div>
           </div>
@@ -849,18 +865,27 @@ html { zoom: var(--screen-zoom); }
               Bagilet</a> for helping with the website esthetics!</em></p>
               <p><a href="https://jeanneastier.github.io/"><em>E</em></a><a href="https://sites.google.com/view/mathis-sansu"><em>a</em></a><a href="https://shiny.ens-paris-saclay.fr/app/gallicagram"><em>s</em></a><a href="https://editor.codecogs.com/?lang=fr-fr"><em>t</em></a><a href="https://scholar.google.com/citations?user=Ac0bSRwAAAAJ&amp;hl=fr"><em>e</em></a><a href="https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf"><em>r</em></a>
               <a href="https://degaucheoudedroite.delemazure.fr/"><em>e</em></a><a href="https://datan.fr/outils/coalition-simulateur"><em>g</em></a><a href="https://www.lemonde.fr/les-decodeurs/article/2019/01/02/correlation-ou-causalite-brillez-en-societe-avec-notre-generateur-aleatoire-de-comparaisons-absurdes_5404286_4355770.html"><em>g</em></a><a href="https://cran.r-project.org/web/packages/lenght/index.html"><em>s</em></a></p>
-<div class="home-project-tiles" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:16px; margin:1.6em 0 1em; text-align:left;">
-<a href="research.html#la-situation-financiere-des-communes" style="display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
-<img src="images/commune_finances_map.jpg" alt="Map of France with each commune coloured by its population in 1901" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
-<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.35;">La Situation financière des communes</h3>
-</a>
-<a href="research.html#a-panel-database-of-newspapers-in-france-during-the-third-republic" style="display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
-<img src="images/annuaire_mermet_1880_title_page.jpg" alt="Title page of the Annuaire de la presse française, 1880, by Émile Mermet" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
-<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.35;">A panel database of newspapers in France during the Third Republic</h3>
-</a>
-<a href="research.html#political-press-and-economic-censorship-in-france-during-the-long-19th-century" style="display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<h3 class="home-projects-heading" style="margin:1.6em 0 0.6em; font-size:1.15rem; text-align:left; width:100%;">My projects...</h3>
+<div class="home-project-tiles" style="display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x proximity; margin:0 0 1em; padding-bottom:10px; width:100%; max-width:calc(100vw - 64px); text-align:left;">
+<a href="research.html#political-press-and-economic-censorship-in-france-during-the-long-19th-century" style="flex:0 0 200px; scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
 <img src="images/cham_caricature_loi_contre_la_presse_detail.jpg" alt="Caricature by Cham: the law against the press crushes a newspaper under a stamp press" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
-<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.35;">Political press and economic censorship in France during the long 19th century</h3>
+<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.3;">Political press and economic censorship in France during the long 19th century</h3>
+</a>
+<a href="research.html#la-situation-financiere-des-communes" style="flex:0 0 200px; scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<img src="images/commune_finances_map.jpg" alt="Map of France with each commune coloured by its population in 1901" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
+<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.3;">La Situation financière des communes</h3>
+</a>
+<a href="research.html#mapping-the-city-of-lyon" style="flex:0 0 200px; scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<img src="images/lyon_addresses_map.jpg" alt="Plan of Lyon in 1847 with the addresses of the people listed in the directories shaded by their number" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
+<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.3;">Mapping the city of Lyon</h3>
+</a>
+<a href="research.html#a-panel-database-of-newspapers-in-france-during-the-third-republic" style="flex:0 0 200px; scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<img src="images/annuaire_mermet_1880_title_page.jpg" alt="Title page of the Annuaire de la presse française, 1880, by Émile Mermet" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
+<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.3;">A panel database of newspapers in France during the Third Republic</h3>
+</a>
+<a href="research.html#bibliographie-de-la-france" style="flex:0 0 200px; scroll-snap-align:start; display:block; background:white; border:1px solid rgba(0, 0, 0, 0.08); border-radius:4px; padding:12px 12px 8px; text-decoration:none;">
+<img src="images/bibliographie_de_l_empire_francais_1811_first_issue.jpg" alt="Head of the first issue of the Bibliographie de l'Empire français, 1 November 1811" style="width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border:1px solid rgba(0, 0, 0, 0.1); margin-bottom:0.7em;"/>
+<h3 style="margin:0 0 0.3em; font-size:0.95rem; line-height:1.3;">Bibliographie de la France</h3>
 </a>
 </div>
             </div>
@@ -868,6 +893,17 @@ html { zoom: var(--screen-zoom); }
       </div>
     </div>
 
+<script>
+// The project tiles of the home page come in a new random order at each visit.
+document.querySelectorAll(".home-project-tiles").forEach(ribbon => {
+  const tiles = [...ribbon.children];
+  for (let i = tiles.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
+  }
+  ribbon.append(...tiles);
+});
+</script>
     <!-- Optional JavaScript -->
     <!-- jQuery first, then Popper.js, then Bootstrap JS -->
     <script>/*! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax/xhr,-manipulation/_evalUrl,-deprecated/ajax-event-alias,-effects,-effects/Tween,-effects/animatedSelector | (c) JS Foundation and other contributors | jquery.org/license */

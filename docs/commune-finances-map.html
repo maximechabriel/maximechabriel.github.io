@@ -2303,6 +2303,13 @@ html { zoom: var(--screen-zoom); }
   .map-frame { height: calc(100vh / var(--screen-zoom) - 78px) !important; border-top: none !important; }
 }
 </style>
+<style type="text/css">
+/* The menu entry of the page being read. */
+.distill-site-header .nav-right a.current {
+  font-weight: 700;
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px;
+}
+</style>
 </head>
 
 <body>
@@ -2323,7 +2330,7 @@ html { zoom: var(--screen-zoom); }
 <span class="page-title">La Situation financière des communes</span>
 <div class="nav-right">
 <a href="index.html">Home</a>
-<a href="research.html">Research</a>
+<a href="research.html" class="current" aria-current="page">Research</a>
 <a href="cv/CV_Maxime_Chabriel.pdf">CV</a>
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
 </div>

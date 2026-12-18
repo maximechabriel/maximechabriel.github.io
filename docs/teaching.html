@@ -2298,6 +2298,13 @@ html { zoom: var(--screen-zoom); }
   d-article { padding-top: 4.75rem !important; }
 }
 </style>
+<style type="text/css">
+/* The menu entry of the page being read. */
+.distill-site-header .nav-right a.current {
+  font-weight: 700;
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px;
+}
+</style>
 </head>
 
 <body>
@@ -2319,7 +2326,7 @@ html { zoom: var(--screen-zoom); }
 <div class="nav-right">
 <a href="index.html">Home</a>
 <a href="research.html">Research</a>
-<a href="teaching.html">Teaching</a>
+<a href="teaching.html" class="current" aria-current="page">Teaching</a>
 <a href="cv/CV_Maxime_Chabriel.pdf">CV</a>
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
 </div>
