@@ -438,7 +438,8 @@ const communes = L.featureGroup().addTo(map);
 // Open on the year with the most figures read, not merely the last one.
 const fullest = D.years.map(y => (D.variables[0].values[y] || []).length)
   .reduce((best, n, k, a) => n > a[best] ? k : best, 0);
-const state = {v: D.variables[0], y: fullest, picked: [], per: "",
+const state = {v: D.variables.find(v => v.key === D.opening) || D.variables[0],
+  y: fullest, picked: [], per: "",
   drawAs: "areas", interpolated: true, borders: false, scale: "quantile"};
 
 // A commune's outline in a year: the one that held then, else the nearest
