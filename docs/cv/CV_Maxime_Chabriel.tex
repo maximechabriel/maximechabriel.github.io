@@ -1,0 +1,139 @@
+%-------------------------------------
+% Resum in LaTeX (XeLaTeX)
+% Author:  HF Yuan
+% Project: https://github.com/xyz-yuanhf/yuan-resume
+% Base on: https://github.com/mattyHerzig/mattys_resume
+%          http://www.jianxu.net/en/
+% License: MIT
+%------------------------------------
+
+\documentclass[a4paper, 10pt]{article}
+\usepackage{myresume}  % Style package
+
+% --------------------  START  --------------------
+\begin{document}
+
+% -------------------- HEADING --------------------
+\begin{flushright}
+  \setstretch{0.6}
+  \item {\Calluna maxime.chabriel@ens-lyon.fr}  
+  \item {\Calluna http://www.maximechabriel.github.io} 
+  \item {\Calluna CERGIC - ENS de Lyon}
+\end{flushright}\vspace{-65pt}
+
+\begin{flushleft}  
+  {\Calluna \fontsize{30pt}{30pt}\selectfont \textsc{Maxime Chabriel}} \\
+  \vspace{0.3cm}
+  {\Calluna \fontsize{14.5pt}{14.5pt}\selectfont \textsc{Ph.D. student}}
+  \noindent\rule{\textwidth}{0.4pt}
+\end{flushleft}
+
+\vspace{1cm}
+
+% -------------------- EDUCATION --------------------
+\sectionBlock{
+\section{Education}
+}{
+\eduHeading
+  {Ph.D. in Economics at CERGIC - ENS de Lyon}{2024 - 2027 \footnotesize{\textit{(expected)}}}
+\itemListStart
+  \myItem{Advisor: Cédric Chambru, Sylvie Démurger}
+  \myItem{Research area: Economic History, Political Economics}
+\itemListEnd
+
+\eduHeading
+{Université Versailles Saint-Quentin}{2022 - 2023}
+\itemListStart
+  \myItem{Master in Quantitative Sociology and Data Science}
+  \myItem{Master thesis in Sociology of science and regulations}
+\itemListEnd
+
+\eduHeading
+  {ENSAE, Institut Polytechnique de Paris}{2018 - 2022}
+\itemListStart
+  \myItem{Engineering degree in Economics, Statistics and Data Science} 
+  \myItem{Specialisation: Data Science applied to Social Sciences}
+\itemListEnd
+
+\eduHeading
+{SciencesPo Paris}{2020 - 2022}
+\itemListStart
+  \myItem{Master in International Development} 
+  \myItem{Specialisation: Asian studies \& Sustainable policies}
+\itemListEnd
+
+\eduHeading
+{CPGE BL}{2015 - 2018}
+
+}
+
+% -------------------- Research --------------------
+\sectionBlock{
+\section{Research projects}
+}{
+\projSimpleHeading
+{Political press and economic censorship in France during the long 19th century}
+}
+
+\sectionBlock{
+\section{Data projects}
+}{
+\projSimpleHeading
+{La Situation financière des communes}
+\projSimpleHeading
+{Mapping the city of Lyon}
+\projHeading
+{A panel database of newspapers in France during the Third Republic}{With Maxence Castiello}{}
+}
+
+% -------------------- Work Experience --------------------
+\sectionBlock{
+\section{Experience}
+}{
+\eduHeading
+    {RITM, Université Paris Saclay}{02/2024 - 08/2024}
+\itemListStart
+  \myItem{Research assistant}
+\itemListEnd
+
+\eduHeading
+  {LISIS, Université Gustave Eiffel}{06/2023 - 11/2023}
+\itemListStart
+    \myItem{Research assistant}
+\itemListEnd
+\eduHeading
+  {CREST, Institut Polytechnique de Paris}{06-09/2020, 01-07/2021, 10/2022-05/2023}
+\itemListStart
+    \myItem{Research assistant}
+\itemListEnd
+\eduHeading
+  {OECD - DCD}{08/2021 - 01/2022}
+\itemListStart
+    \myItem{Consultant}
+\itemListEnd
+}
+
+% -------------------- SKILLS --------------------
+\sectionBlock{
+\section{Skills}
+}{
+\skillListStart
+\justifying
+\item \emph{Languages}: French, English, Spanish
+\item \emph{Programming}: {\Courier \fontsize{11pt}{11pt}\selectfont Python}, {\Courier \fontsize{11pt}{11pt}\selectfont R}, {\Courier \fontsize{11pt}{11pt}\selectfont Stata}, {\Courier \fontsize{11pt}{11pt}\selectfont SAS}, {\Courier \fontsize{11pt}{11pt}\selectfont SQL}, {\Courier \fontsize{11pt}{11pt}\selectfont LaTeX}
+\skillListEnd
+}
+
+% -------------------- OTHERS --------------------
+\sectionBlock{
+\section{Academic roles}
+}{
+\skillListStart
+\justifying
+\item \emph{Data reviewers}: \textit{European Societies} (10/2022-05/2023)
+\item \emph{Lecturer}: Introduction to Quantitative Methods (2024-2026)
+\skillListEnd
+}
+
+\end{document}
+

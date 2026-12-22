@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /lyon-map/people/
+Disallow: /lyon-map/people_of_each_year/
+Disallow: /lyon-map/map_data/
+Disallow: /commune-map/commune_map_data/
+Disallow: /mapping-the-city-of-lyon/people/
+Disallow: /mapping-the-city-of-lyon/people_of_each_year/
+Disallow: /mapping-the-city-of-lyon/map_data/
+Disallow: /situation-financiere-des-communes/commune_map_data/
